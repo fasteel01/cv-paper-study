@@ -297,7 +297,8 @@
   arxiv_id: "2010.11929"
   reference_url: "https://arxiv.org/abs/2010.11929"
   slug: "vit"
-  status: pending
+  status: done
+  date: "2026-11-30"
 
 - week: 11
   order: 2
@@ -310,7 +311,8 @@
   arxiv_id: "2005.12872"
   reference_url: "https://arxiv.org/abs/2005.12872"
   slug: "detr"
-  status: pending
+  status: done
+  date: "2026-11-30"
 
 - week: 12
   order: 1
