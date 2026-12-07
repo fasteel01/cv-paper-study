@@ -325,7 +325,8 @@
   arxiv_id: "2103.14030"
   reference_url: "https://arxiv.org/abs/2103.14030"
   slug: "swin-transformer"
-  status: pending
+  status: done
+  date: "2026-12-07"
 
 - week: 12
   order: 2
@@ -338,7 +339,8 @@
   arxiv_id: "2103.00020"
   reference_url: "https://arxiv.org/abs/2103.00020"
   slug: "clip"
-  status: pending
+  status: done
+  date: "2026-12-07"
 
 - week: 13
   order: 1

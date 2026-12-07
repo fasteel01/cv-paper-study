@@ -49,8 +49,8 @@ papers/
 | 10 | [Transformer](./papers/week10/transformer) — Attention Is All You Need (2017) | transformer-era | ✅ |
 | 11 | [ViT](./papers/week11/vit) — An Image is Worth 16x16 Words (2020) | transformer-era | ✅ |
 | 11 | [DETR](./papers/week11/detr) — End-to-End Object Detection with Transformers (2020) | transformer-era | ✅ |
-| 12 | Swin Transformer (2021) | transformer-era | ⏳ |
-| 12 | CLIP (2021) | transformer-era | ⏳ |
+| 12 | [Swin Transformer](./papers/week12/swin-transformer) — Hierarchical Vision Transformer using Shifted Windows (2021) | transformer-era | ✅ |
+| 12 | [CLIP](./papers/week12/clip) — Learning Transferable Visual Models From Natural Language Supervision (2021) | transformer-era | ✅ |
 | 13 | MAE (2021) | self-supervised | ⏳ |
 | 13 | DINO (2021) | self-supervised | ⏳ |
 
