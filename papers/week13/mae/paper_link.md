@@ -1,0 +1,11 @@
+# 원문 링크
+
+- **논문**: Masked Autoencoders Are Scalable Vision Learners
+- **저자**: Kaiming He, Xinlei Chen, Saining Xie, Yanghao Li, Piotr Dollár, Ross Girshick
+- **출처**: CVPR 2022 (arXiv 2021)
+- **원문**: https://arxiv.org/abs/2111.06377
+- **arXiv ID**: 2111.06377
+
+> 참고: 이 저장소 자동화는 원문 PDF 바이너리를 직접 내려받지 않습니다.
+> 위 링크에서 원문 PDF는 링크에서 직접 받아 보관하시는 것을 권장합니다.
+> `summary.md`는 원문 내용을 바탕으로 정리한 요약 노트입니다.

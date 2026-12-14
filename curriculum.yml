@@ -353,7 +353,8 @@
   arxiv_id: "2111.06377"
   reference_url: "https://arxiv.org/abs/2111.06377"
   slug: "mae"
-  status: pending
+  status: done
+  date: "2026-12-14"
 
 - week: 13
   order: 2
@@ -366,4 +367,5 @@
   arxiv_id: "2104.14294"
   reference_url: "https://arxiv.org/abs/2104.14294"
   slug: "dino"
-  status: pending
+  status: done
+  date: "2026-12-14"

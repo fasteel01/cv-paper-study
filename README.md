@@ -51,8 +51,8 @@ papers/
 | 11 | [DETR](./papers/week11/detr) — End-to-End Object Detection with Transformers (2020) | transformer-era | ✅ |
 | 12 | [Swin Transformer](./papers/week12/swin-transformer) — Hierarchical Vision Transformer using Shifted Windows (2021) | transformer-era | ✅ |
 | 12 | [CLIP](./papers/week12/clip) — Learning Transferable Visual Models From Natural Language Supervision (2021) | transformer-era | ✅ |
-| 13 | MAE (2021) | self-supervised | ⏳ |
-| 13 | DINO (2021) | self-supervised | ⏳ |
+| 13 | [MAE](./papers/week13/mae) — Masked Autoencoders Are Scalable Vision Learners (2021) | self-supervised | ✅ |
+| 13 | [DINO](./papers/week13/dino) — Emerging Properties in Self-Supervised Vision Transformers (2021) | self-supervised | ✅ |
 
 ## 참고
 
